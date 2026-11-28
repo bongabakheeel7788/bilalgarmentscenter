@@ -5441,7 +5441,7 @@
      "size": "L",
      "colour": "Lemon",
      "price": 1700,
-     "availability": "few"
+     "availability": "out"
     }
    ],
    "first_published": "2026-10-18",
@@ -11121,7 +11121,7 @@
      "size": "26",
      "colour": "Washable",
      "price": 650,
-     "availability": "few"
+     "availability": "out"
     },
     {
      "id": 670,
@@ -11149,7 +11149,7 @@
      "size": "34",
      "colour": "Washable",
      "price": 700,
-     "availability": "in"
+     "availability": "few"
     }
    ],
    "first_published": "2026-09-22",
@@ -16934,7 +16934,7 @@
    "name": "Suits",
    "icon": "suit",
    "colour": "blue",
-   "total": 293,
+   "total": 298,
    "online": 77,
    "months": [
     0,
@@ -17009,7 +17009,7 @@
    "name": "Shalwar Kameez",
    "icon": "shalwar",
    "colour": "blue",
-   "total": 13,
+   "total": 15,
    "online": 0,
    "months": [
     12,
@@ -17240,12 +17240,24 @@
    "sizes": []
   },
   {
+   "key": "boys|Baggy Pent",
+   "group": "boys",
+   "category": "Baggy Pent",
+   "name": "Baggy Pent",
+   "icon": "shirt",
+   "colour": "sand",
+   "total": 1,
+   "online": 0,
+   "months": null,
+   "sizes": []
+  },
+  {
    "key": "boys|Frocks",
    "group": "boys",
    "category": "Frocks",
    "name": "Frocks",
    "icon": "frock",
-   "colour": "lilac",
+   "colour": "lemon",
    "total": 1,
    "online": 0,
    "months": [
@@ -17260,7 +17272,7 @@
    "category": "GLOVES",
    "name": "GLOVES",
    "icon": "shirt",
-   "colour": "blue",
+   "colour": "mint",
    "total": 1,
    "online": 0,
    "months": null,
@@ -17272,7 +17284,7 @@
    "category": "KNIT WEAR",
    "name": "KNIT WEAR",
    "icon": "shirt",
-   "colour": "mint",
+   "colour": "peach",
    "total": 1,
    "online": 0,
    "months": [
@@ -17287,7 +17299,19 @@
    "category": "Koti",
    "name": "Koti",
    "icon": "shirt",
-   "colour": "peach",
+   "colour": "lilac",
+   "total": 1,
+   "online": 0,
+   "months": null,
+   "sizes": []
+  },
+  {
+   "key": "boys|Narrow Pent",
+   "group": "boys",
+   "category": "Narrow Pent",
+   "name": "Narrow Pent",
+   "icon": "shirt",
+   "colour": "lemon",
    "total": 1,
    "online": 0,
    "months": null,
@@ -17299,7 +17323,7 @@
    "category": "Tights",
    "name": "Tights",
    "icon": "shirt",
-   "colour": "lilac",
+   "colour": "rose",
    "total": 1,
    "online": 0,
    "months": [
@@ -17314,7 +17338,7 @@
    "category": "UPPER",
    "name": "UPPER",
    "icon": "shirt",
-   "colour": "lemon",
+   "colour": "sky",
    "total": 1,
    "online": 0,
    "months": null,
@@ -17327,7 +17351,7 @@
    "name": "Suits",
    "icon": "suit",
    "colour": "blue",
-   "total": 317,
+   "total": 320,
    "online": 59,
    "months": [
     0,
