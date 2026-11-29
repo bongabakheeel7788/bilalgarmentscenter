@@ -71,6 +71,11 @@
    "slug": "casual-shirts"
   },
   {
+   "name": "Narrow Pent",
+   "parent": "Casual Pants",
+   "slug": "casual-pants-narrow-pent"
+  },
+  {
    "name": "Trousers",
    "parent": null,
    "slug": "trousers"
@@ -9800,10 +9805,10 @@
   },
   {
    "code": "STY-1244",
-   "slug": "boys-jeans-pent-casual-pants-by-new-raza-sty-1244",
-   "name": "Boys Jeans pent Casual Pants by New Raza",
-   "category": "Casual Pants",
-   "category_parent": null,
+   "slug": "boys-jeans-pent-narrow-pent-by-new-raza-sty-1244",
+   "name": "Boys Jeans pent Narrow Pent by New Raza",
+   "category": "Narrow Pent",
+   "category_parent": "Casual Pants",
    "size_group": "Boys Pents",
    "gender": "boys",
    "fabric": "Jeans",
@@ -9872,7 +9877,7 @@
    "first_published": "2026-09-22",
    "description": null,
    "free_delivery": false,
-   "updated": "2026-10-04",
+   "updated": "2026-11-29",
    "is_new": false
   },
   {
@@ -11031,10 +11036,10 @@
   },
   {
    "code": "STY-1191",
-   "slug": "boys-jeans-pent-casual-pants-by-mk-sty-1191",
-   "name": "Boys Jeans pent Casual Pants by M.K",
-   "category": "Casual Pants",
-   "category_parent": null,
+   "slug": "boys-jeans-pent-narrow-pent-by-mk-sty-1191",
+   "name": "Boys Jeans pent Narrow Pent by M.K",
+   "category": "Narrow Pent",
+   "category_parent": "Casual Pants",
    "size_group": "Boys Pents",
    "gender": "boys",
    "fabric": "Jeans",
@@ -11121,41 +11126,41 @@
      "size": "26",
      "colour": "Washable",
      "price": 650,
-     "availability": "out"
+     "availability": "few"
     },
     {
      "id": 670,
      "size": "28",
      "colour": "Washable",
      "price": 650,
-     "availability": "out"
+     "availability": "few"
     },
     {
      "id": 671,
      "size": "30",
      "colour": "Washable",
      "price": 700,
-     "availability": "out"
+     "availability": "few"
     },
     {
      "id": 672,
      "size": "32",
      "colour": "Washable",
      "price": 700,
-     "availability": "out"
+     "availability": "in"
     },
     {
      "id": 673,
      "size": "34",
      "colour": "Washable",
      "price": 700,
-     "availability": "few"
+     "availability": "in"
     }
    ],
    "first_published": "2026-09-22",
    "description": null,
    "free_delivery": false,
-   "updated": "2026-10-04",
+   "updated": "2026-11-29",
    "is_new": false
   },
   {
@@ -16973,31 +16978,31 @@
    "sizes": []
   },
   {
-   "key": "boys|Casual Pants",
-   "group": "boys",
-   "category": "Casual Pants",
-   "name": "Pants",
-   "icon": "pants",
-   "colour": "rose",
-   "total": 22,
-   "online": 6,
-   "months": [
-    12,
-    168
-   ],
-   "sizes": []
-  },
-  {
    "key": "boys|Tracksuit",
    "group": "boys",
    "category": "Tracksuit",
    "name": "Tracksuits",
    "icon": "tracksuit",
-   "colour": "blue",
+   "colour": "sand",
    "total": 21,
    "online": 0,
    "months": [
     36,
+    168
+   ],
+   "sizes": []
+  },
+  {
+   "key": "boys|Casual Pants",
+   "group": "boys",
+   "category": "Casual Pants",
+   "name": "Pants",
+   "icon": "pants",
+   "colour": "sky",
+   "total": 20,
+   "online": 4,
+   "months": [
+    12,
     168
    ],
    "sizes": []
@@ -17087,12 +17092,27 @@
    "sizes": []
   },
   {
+   "key": "boys|Narrow Pent",
+   "group": "boys",
+   "category": "Narrow Pent",
+   "name": "Narrow Pent",
+   "icon": "shirt",
+   "colour": "lemon",
+   "total": 5,
+   "online": 2,
+   "months": [
+    36,
+    132
+   ],
+   "sizes": []
+  },
+  {
    "key": "boys|Pent coat",
    "group": "boys",
    "category": "Pent coat",
    "name": "Pent coat",
    "icon": "shirt",
-   "colour": "lemon",
+   "colour": "rose",
    "total": 5,
    "online": 0,
    "months": [
@@ -17107,7 +17127,7 @@
    "category": "Round Neck",
    "name": "Round Neck",
    "icon": "shirt",
-   "colour": "rose",
+   "colour": "sky",
    "total": 5,
    "online": 4,
    "months": [
@@ -17122,7 +17142,7 @@
    "category": "High Neck",
    "name": "High Neck",
    "icon": "shirt",
-   "colour": "sky",
+   "colour": "sand",
    "total": 4,
    "online": 0,
    "months": [
@@ -17137,25 +17157,13 @@
    "category": "Blanket",
    "name": "Blanket",
    "icon": "shawl",
-   "colour": "blue",
+   "colour": "mint",
    "total": 3,
    "online": 0,
    "months": [
     0,
     24
    ],
-   "sizes": []
-  },
-  {
-   "key": "boys|Narrow Pent",
-   "group": "boys",
-   "category": "Narrow Pent",
-   "name": "Narrow Pent",
-   "icon": "shirt",
-   "colour": "blue",
-   "total": 3,
-   "online": 0,
-   "months": null,
    "sizes": []
   },
   {
