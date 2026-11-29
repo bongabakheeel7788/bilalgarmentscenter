@@ -7295,7 +7295,7 @@
      "size": "M",
      "colour": "Denim Blue",
      "price": 1200,
-     "availability": "few"
+     "availability": "out"
     },
     {
      "id": 2515,
@@ -17024,9 +17024,24 @@
    "name": "Jackets",
    "icon": "shirt",
    "colour": "sand",
-   "total": 7,
+   "total": 8,
    "online": 0,
    "months": null,
+   "sizes": []
+  },
+  {
+   "key": "boys|Belts",
+   "group": "boys",
+   "category": "Belts",
+   "name": "Belts",
+   "icon": "cap",
+   "colour": "rose",
+   "total": 7,
+   "online": 0,
+   "months": [
+    48,
+    216
+   ],
    "sizes": []
   },
   {
@@ -17035,7 +17050,7 @@
    "category": "Socks",
    "name": "Socks",
    "icon": "cap",
-   "colour": "rose",
+   "colour": "sky",
    "total": 7,
    "online": 0,
    "months": [
@@ -17050,7 +17065,7 @@
    "category": "Caps",
    "name": "Caps",
    "icon": "cap",
-   "colour": "sky",
+   "colour": "sand",
    "total": 6,
    "online": 0,
    "months": [
@@ -17065,25 +17080,10 @@
    "category": "Uniform Shirts",
    "name": "Uniform shirts",
    "icon": "uniform",
-   "colour": "mint",
+   "colour": "peach",
    "total": 6,
    "online": 0,
    "months": null,
-   "sizes": []
-  },
-  {
-   "key": "boys|Belts",
-   "group": "boys",
-   "category": "Belts",
-   "name": "Belts",
-   "icon": "cap",
-   "colour": "blue",
-   "total": 5,
-   "online": 0,
-   "months": [
-    48,
-    216
-   ],
    "sizes": []
   },
   {
@@ -18002,7 +18002,7 @@
    "name": "Belts",
    "icon": "cap",
    "colour": "blue",
-   "total": 6,
+   "total": 8,
    "online": 0,
    "months": null,
    "sizes": [
