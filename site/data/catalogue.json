@@ -3459,7 +3459,7 @@
      "size": "2",
      "colour": "C Green",
      "price": 600,
-     "availability": "few"
+     "availability": "out"
     },
     {
      "id": 4394,
@@ -17623,12 +17623,24 @@
    "sizes": []
   },
   {
+   "key": "girls|Long Jersey",
+   "group": "girls",
+   "category": "Long Jersey",
+   "name": "Long Jersey",
+   "icon": "shirt",
+   "colour": "lilac",
+   "total": 1,
+   "online": 0,
+   "months": null,
+   "sizes": []
+  },
+  {
    "key": "girls|Scarf",
    "group": "girls",
    "category": "Scarf",
    "name": "Scarf",
    "icon": "stole",
-   "colour": "rose",
+   "colour": "sky",
    "total": 1,
    "online": 0,
    "months": null,
@@ -17640,7 +17652,7 @@
    "category": "School Caps",
    "name": "School Caps",
    "icon": "cap",
-   "colour": "mint",
+   "colour": "peach",
    "total": 1,
    "online": 0,
    "months": null,
@@ -17652,7 +17664,19 @@
    "category": "School Shawal",
    "name": "School Shawal",
    "icon": "shirt",
-   "colour": "rose",
+   "colour": "sky",
+   "total": 1,
+   "online": 0,
+   "months": null,
+   "sizes": []
+  },
+  {
+   "key": "girls|Short Jersey",
+   "group": "girls",
+   "category": "Short Jersey",
+   "name": "Short Jersey",
+   "icon": "shirt",
+   "colour": "sand",
    "total": 1,
    "online": 0,
    "months": null,
@@ -17664,7 +17688,7 @@
    "category": "Tights",
    "name": "Tights",
    "icon": "shirt",
-   "colour": "sky",
+   "colour": "blue",
    "total": 1,
    "online": 0,
    "months": [
@@ -17679,7 +17703,7 @@
    "category": "Tracksuit",
    "name": "Tracksuits",
    "icon": "tracksuit",
-   "colour": "peach",
+   "colour": "lemon",
    "total": 1,
    "online": 0,
    "months": [
