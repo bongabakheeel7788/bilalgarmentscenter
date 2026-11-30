@@ -5418,7 +5418,7 @@
      "size": "S",
      "colour": "Sky",
      "price": 1700,
-     "availability": "few"
+     "availability": "out"
     },
     {
      "id": 3727,
@@ -17329,12 +17329,24 @@
    "sizes": []
   },
   {
+   "key": "boys|School Caps",
+   "group": "boys",
+   "category": "School Caps",
+   "name": "School Caps",
+   "icon": "cap",
+   "colour": "peach",
+   "total": 1,
+   "online": 0,
+   "months": null,
+   "sizes": []
+  },
+  {
    "key": "boys|Tights",
    "group": "boys",
    "category": "Tights",
    "name": "Tights",
    "icon": "shirt",
-   "colour": "rose",
+   "colour": "sky",
    "total": 1,
    "online": 0,
    "months": [
@@ -17349,7 +17361,7 @@
    "category": "UPPER",
    "name": "UPPER",
    "icon": "shirt",
-   "colour": "sky",
+   "colour": "sand",
    "total": 1,
    "online": 0,
    "months": null,
@@ -17623,12 +17635,36 @@
    "sizes": []
   },
   {
+   "key": "girls|School Caps",
+   "group": "girls",
+   "category": "School Caps",
+   "name": "School Caps",
+   "icon": "cap",
+   "colour": "mint",
+   "total": 1,
+   "online": 0,
+   "months": null,
+   "sizes": []
+  },
+  {
+   "key": "girls|School Shawal",
+   "group": "girls",
+   "category": "School Shawal",
+   "name": "School Shawal",
+   "icon": "shirt",
+   "colour": "rose",
+   "total": 1,
+   "online": 0,
+   "months": null,
+   "sizes": []
+  },
+  {
    "key": "girls|Tights",
    "group": "girls",
    "category": "Tights",
    "name": "Tights",
    "icon": "shirt",
-   "colour": "lemon",
+   "colour": "sky",
    "total": 1,
    "online": 0,
    "months": [
@@ -17643,7 +17679,7 @@
    "category": "Tracksuit",
    "name": "Tracksuits",
    "icon": "tracksuit",
-   "colour": "blue",
+   "colour": "peach",
    "total": 1,
    "online": 0,
    "months": [
@@ -18164,12 +18200,40 @@
    ]
   },
   {
+   "key": "accessories|School Caps",
+   "group": "accessories",
+   "category": "School Caps",
+   "name": "School Caps",
+   "icon": "cap",
+   "colour": "lilac",
+   "total": 1,
+   "online": 0,
+   "months": null,
+   "sizes": [
+    "STD"
+   ]
+  },
+  {
+   "key": "accessories|School Shawal",
+   "group": "accessories",
+   "category": "School Shawal",
+   "name": "School Shawal",
+   "icon": "shirt",
+   "colour": "sand",
+   "total": 1,
+   "online": 0,
+   "months": null,
+   "sizes": [
+    "STD"
+   ]
+  },
+  {
    "key": "accessories|UNDERWEAR",
    "group": "accessories",
    "category": "UNDERWEAR",
    "name": "UNDERWEAR",
    "icon": "shirt",
-   "colour": "sky",
+   "colour": "blue",
    "total": 1,
    "online": 0,
    "months": null,
