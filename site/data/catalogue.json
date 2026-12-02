@@ -3029,7 +3029,7 @@
      "size": "S",
      "colour": "skin",
      "price": 1100,
-     "availability": "few"
+     "availability": "out"
     },
     {
      "id": 4414,
@@ -11133,7 +11133,7 @@
      "size": "28",
      "colour": "Washable",
      "price": 650,
-     "availability": "few"
+     "availability": "out"
     },
     {
      "id": 671,
