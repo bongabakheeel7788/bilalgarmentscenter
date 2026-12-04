@@ -815,7 +815,7 @@
      "size": "28",
      "colour": "Musterd",
      "price": 2100,
-     "availability": "few"
+     "availability": "out"
     },
     {
      "id": 5703,
@@ -17901,12 +17901,27 @@
    ]
   },
   {
+   "key": "gents|Jackets",
+   "group": "gents",
+   "category": "Jackets",
+   "name": "Jackets",
+   "icon": "shirt",
+   "colour": "rose",
+   "total": 1,
+   "online": 0,
+   "months": null,
+   "sizes": [
+    "M",
+    "XL"
+   ]
+  },
+  {
    "key": "gents|KNIT WEAR",
    "group": "gents",
    "category": "KNIT WEAR",
    "name": "KNIT WEAR",
    "icon": "shirt",
-   "colour": "rose",
+   "colour": "sky",
    "total": 1,
    "online": 0,
    "months": null,
@@ -17921,7 +17936,7 @@
    "category": "UNDERWEAR",
    "name": "UNDERWEAR",
    "icon": "shirt",
-   "colour": "sky",
+   "colour": "sand",
    "total": 1,
    "online": 0,
    "months": null,
