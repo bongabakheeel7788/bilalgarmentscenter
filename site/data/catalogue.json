@@ -18150,12 +18150,26 @@
    ]
   },
   {
+   "key": "accessories|Gents Caps",
+   "group": "accessories",
+   "category": "Gents Caps",
+   "name": "Gents Caps",
+   "icon": "cap",
+   "colour": "lilac",
+   "total": 2,
+   "online": 0,
+   "months": null,
+   "sizes": [
+    "STD"
+   ]
+  },
+  {
    "key": "accessories|Handkerchief",
    "group": "accessories",
    "category": "Handkerchief",
    "name": "Handkerchiefs",
    "icon": "hanky",
-   "colour": "peach",
+   "colour": "lilac",
    "total": 2,
    "online": 0,
    "months": null,
@@ -18169,7 +18183,7 @@
    "category": "KNIT WEAR",
    "name": "KNIT WEAR",
    "icon": "shirt",
-   "colour": "sand",
+   "colour": "blue",
    "total": 2,
    "online": 0,
    "months": null,
@@ -18184,7 +18198,7 @@
    "category": "NIKER",
    "name": "NIKER",
    "icon": "shirt",
-   "colour": "blue",
+   "colour": "mint",
    "total": 2,
    "online": 0,
    "months": null,
@@ -18198,27 +18212,13 @@
    "category": "Feeder",
    "name": "Feeder",
    "icon": "shirt",
-   "colour": "mint",
+   "colour": "peach",
    "total": 1,
    "online": 0,
    "months": null,
    "sizes": [
     "M",
     "L"
-   ]
-  },
-  {
-   "key": "accessories|Gents Caps",
-   "group": "accessories",
-   "category": "Gents Caps",
-   "name": "Gents Caps",
-   "icon": "cap",
-   "colour": "sand",
-   "total": 1,
-   "online": 0,
-   "months": null,
-   "sizes": [
-    "STD"
    ]
   },
   {
