@@ -1931,7 +1931,7 @@
      "size": "26",
      "colour": "Off White",
      "price": 450,
-     "availability": "few"
+     "availability": "out"
     },
     {
      "id": 5311,
@@ -5173,7 +5173,7 @@
      "size": "1",
      "colour": "Blue",
      "price": 1000,
-     "availability": "few"
+     "availability": "out"
     },
     {
      "id": 4219,
@@ -5882,14 +5882,14 @@
      "size": "1",
      "colour": "Cream",
      "price": 1350,
-     "availability": "few"
+     "availability": "out"
     },
     {
      "id": 3484,
      "size": "2",
      "colour": "Cream",
      "price": 1350,
-     "availability": "few"
+     "availability": "out"
     }
    ],
    "first_published": "2026-10-17",
