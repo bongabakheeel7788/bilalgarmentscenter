@@ -2221,7 +2221,7 @@
      "size": "18",
      "colour": "Black",
      "price": 400,
-     "availability": "few"
+     "availability": "out"
     },
     {
      "id": 5283,
@@ -2242,7 +2242,7 @@
      "size": "18",
      "colour": "Navy Blue",
      "price": 400,
-     "availability": "few"
+     "availability": "out"
     },
     {
      "id": 5286,
@@ -2284,7 +2284,7 @@
      "size": "18",
      "colour": "White",
      "price": 400,
-     "availability": "few"
+     "availability": "out"
     },
     {
      "id": 5278,
@@ -17029,7 +17029,7 @@
    "name": "Jackets",
    "icon": "shirt",
    "colour": "sand",
-   "total": 9,
+   "total": 10,
    "online": 0,
    "months": null,
    "sizes": []
