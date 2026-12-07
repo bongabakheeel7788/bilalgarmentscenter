@@ -17829,12 +17829,26 @@
    ]
   },
   {
+   "key": "gents|Mens Jersey",
+   "group": "gents",
+   "category": "Mens Jersey",
+   "name": "Mens Jersey",
+   "icon": "shirt",
+   "colour": "blue",
+   "total": 2,
+   "online": 0,
+   "months": null,
+   "sizes": [
+    "Mens Jersey"
+   ]
+  },
+  {
    "key": "gents|NIKER",
    "group": "gents",
    "category": "NIKER",
    "name": "NIKER",
    "icon": "shirt",
-   "colour": "blue",
+   "colour": "mint",
    "total": 2,
    "online": 0,
    "months": null,
@@ -17848,7 +17862,7 @@
    "category": "Socks",
    "name": "Socks",
    "icon": "cap",
-   "colour": "sky",
+   "colour": "sand",
    "total": 2,
    "online": 0,
    "months": null,
@@ -17863,12 +17877,12 @@
    "category": "Sweater",
    "name": "Sweater",
    "icon": "shirt",
-   "colour": "peach",
+   "colour": "lilac",
    "total": 2,
    "online": 0,
    "months": null,
    "sizes": [
-    "FULL SIZE",
+    "Mens Sweater",
     "L"
    ]
   },
@@ -17878,7 +17892,7 @@
    "category": "Gents Caps",
    "name": "Gents Caps",
    "icon": "cap",
-   "colour": "blue",
+   "colour": "mint",
    "total": 1,
    "online": 0,
    "months": null,
@@ -17892,7 +17906,7 @@
    "category": "Half socks",
    "name": "Half socks",
    "icon": "cap",
-   "colour": "mint",
+   "colour": "peach",
    "total": 1,
    "online": 0,
    "months": null,
@@ -17906,7 +17920,7 @@
    "category": "Jackets",
    "name": "Jackets",
    "icon": "shirt",
-   "colour": "rose",
+   "colour": "sky",
    "total": 1,
    "online": 0,
    "months": null,
@@ -17921,7 +17935,7 @@
    "category": "KNIT WEAR",
    "name": "KNIT WEAR",
    "icon": "shirt",
-   "colour": "sky",
+   "colour": "sand",
    "total": 1,
    "online": 0,
    "months": null,
@@ -17936,7 +17950,7 @@
    "category": "UNDERWEAR",
    "name": "UNDERWEAR",
    "icon": "shirt",
-   "colour": "sand",
+   "colour": "blue",
    "total": 1,
    "online": 0,
    "months": null,
@@ -17961,12 +17975,27 @@
    ]
   },
   {
+   "key": "ladies|Sweater",
+   "group": "ladies",
+   "category": "Sweater",
+   "name": "Sweater",
+   "icon": "shirt",
+   "colour": "peach",
+   "total": 15,
+   "online": 0,
+   "months": null,
+   "sizes": [
+    "Standard Size",
+    "XL"
+   ]
+  },
+  {
    "key": "ladies|Full Size",
    "group": "ladies",
    "category": "Full Size",
    "name": "Full size",
    "icon": "fullsize",
-   "colour": "sand",
+   "colour": "blue",
    "total": 11,
    "online": 0,
    "months": null,
@@ -17976,32 +18005,17 @@
    ]
   },
   {
-   "key": "ladies|Sweater",
+   "key": "ladies|Short Jersey",
    "group": "ladies",
-   "category": "Sweater",
-   "name": "Sweater",
-   "icon": "shirt",
-   "colour": "lilac",
-   "total": 11,
-   "online": 0,
-   "months": null,
-   "sizes": [
-    "Standard Size",
-    "XL"
-   ]
-  },
-  {
-   "key": "ladies|Mama Size Jersey",
-   "group": "ladies",
-   "category": "Mama Size Jersey",
-   "name": "Mama Size Jersey",
+   "category": "Short Jersey",
+   "name": "Short Jersey",
    "icon": "shirt",
    "colour": "lemon",
-   "total": 3,
+   "total": 7,
    "online": 0,
    "months": null,
    "sizes": [
-    "STD"
+    "Short Jersey"
    ]
   },
   {
@@ -18011,6 +18025,21 @@
    "name": "Mama Size Sweater",
    "icon": "shirt",
    "colour": "rose",
+   "total": 4,
+   "online": 0,
+   "months": null,
+   "sizes": [
+    "STD",
+    "Short Sweater"
+   ]
+  },
+  {
+   "key": "ladies|Mama Size Jersey",
+   "group": "ladies",
+   "category": "Mama Size Jersey",
+   "name": "Mama Size Jersey",
+   "icon": "shirt",
+   "colour": "sky",
    "total": 3,
    "online": 0,
    "months": null,
@@ -18024,7 +18053,7 @@
    "category": "Socks",
    "name": "Socks",
    "icon": "cap",
-   "colour": "lilac",
+   "colour": "lemon",
    "total": 3,
    "online": 0,
    "months": null,
@@ -18038,7 +18067,7 @@
    "category": "Stoller",
    "name": "Stoller",
    "icon": "stole",
-   "colour": "mint",
+   "colour": "peach",
    "total": 2,
    "online": 0,
    "months": null,
@@ -18052,7 +18081,7 @@
    "category": "Gallace",
    "name": "Gallace",
    "icon": "shirt",
-   "colour": "blue",
+   "colour": "mint",
    "total": 1,
    "online": 0,
    "months": null,
@@ -18061,12 +18090,26 @@
    ]
   },
   {
+   "key": "ladies|Long Jersey",
+   "group": "ladies",
+   "category": "Long Jersey",
+   "name": "Long Jersey",
+   "icon": "shirt",
+   "colour": "peach",
+   "total": 1,
+   "online": 0,
+   "months": null,
+   "sizes": [
+    "Long Jersey"
+   ]
+  },
+  {
    "key": "ladies|Matha Patti",
    "group": "ladies",
    "category": "Matha Patti",
    "name": "Matha Patti",
    "icon": "shirt",
-   "colour": "mint",
+   "colour": "lilac",
    "total": 1,
    "online": 0,
    "months": null,
