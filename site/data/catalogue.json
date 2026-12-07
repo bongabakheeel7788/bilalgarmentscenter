@@ -2403,7 +2403,7 @@
      "size": "22",
      "colour": "Off White",
      "price": 400,
-     "availability": "few"
+     "availability": "out"
     },
     {
      "id": 5276,
@@ -17050,32 +17050,32 @@
    "sizes": []
   },
   {
-   "key": "boys|Socks",
+   "key": "boys|Caps",
    "group": "boys",
-   "category": "Socks",
-   "name": "Socks",
+   "category": "Caps",
+   "name": "Caps",
    "icon": "cap",
    "colour": "sky",
    "total": 7,
    "online": 0,
    "months": [
     0,
-    120
+    24
    ],
    "sizes": []
   },
   {
-   "key": "boys|Caps",
+   "key": "boys|Socks",
    "group": "boys",
-   "category": "Caps",
-   "name": "Caps",
+   "category": "Socks",
+   "name": "Socks",
    "icon": "cap",
    "colour": "sand",
-   "total": 6,
+   "total": 7,
    "online": 0,
    "months": [
     0,
-    24
+    120
    ],
    "sizes": []
   },
@@ -17197,12 +17197,24 @@
    "sizes": []
   },
   {
+   "key": "boys|GLOVES",
+   "group": "boys",
+   "category": "GLOVES",
+   "name": "GLOVES",
+   "icon": "shirt",
+   "colour": "lilac",
+   "total": 2,
+   "online": 0,
+   "months": null,
+   "sizes": []
+  },
+  {
    "key": "boys|Towels",
    "group": "boys",
    "category": "Towels",
    "name": "Towels",
    "icon": "towel",
-   "colour": "sky",
+   "colour": "sand",
    "total": 2,
    "online": 0,
    "months": null,
@@ -17214,7 +17226,7 @@
    "category": "Uniform Pants",
    "name": "Uniform pants",
    "icon": "uniform",
-   "colour": "lilac",
+   "colour": "lemon",
    "total": 2,
    "online": 0,
    "months": null,
@@ -17226,7 +17238,7 @@
    "category": "Waist Pants",
    "name": "Waist Pants",
    "icon": "waist",
-   "colour": "lilac",
+   "colour": "lemon",
    "total": 2,
    "online": 0,
    "months": null,
@@ -17238,7 +17250,7 @@
    "category": "Baby Bibs",
    "name": "Baby Bibs",
    "icon": "shirt",
-   "colour": "sky",
+   "colour": "sand",
    "total": 1,
    "online": 0,
    "months": [
@@ -17253,7 +17265,7 @@
    "category": "Baby Shawls",
    "name": "Baby shawls",
    "icon": "shawl",
-   "colour": "blue",
+   "colour": "mint",
    "total": 1,
    "online": 0,
    "months": [
@@ -17268,7 +17280,7 @@
    "category": "BABY SHOES",
    "name": "BABY SHOES",
    "icon": "shirt",
-   "colour": "blue",
+   "colour": "mint",
    "total": 1,
    "online": 0,
    "months": null,
@@ -17280,25 +17292,13 @@
    "category": "Frocks",
    "name": "Frocks",
    "icon": "frock",
-   "colour": "rose",
+   "colour": "sky",
    "total": 1,
    "online": 0,
    "months": [
     60,
     132
    ],
-   "sizes": []
-  },
-  {
-   "key": "boys|GLOVES",
-   "group": "boys",
-   "category": "GLOVES",
-   "name": "GLOVES",
-   "icon": "shirt",
-   "colour": "peach",
-   "total": 1,
-   "online": 0,
-   "months": null,
    "sizes": []
   },
   {
@@ -17404,7 +17404,7 @@
    "name": "Caps",
    "icon": "cap",
    "colour": "blue",
-   "total": 7,
+   "total": 8,
    "online": 0,
    "months": [
     0,
@@ -17503,12 +17503,24 @@
    "sizes": []
   },
   {
+   "key": "girls|GLOVES",
+   "group": "girls",
+   "category": "GLOVES",
+   "name": "GLOVES",
+   "icon": "shirt",
+   "colour": "peach",
+   "total": 2,
+   "online": 0,
+   "months": null,
+   "sizes": []
+  },
+  {
    "key": "girls|Stoller",
    "group": "girls",
    "category": "Stoller",
    "name": "Stoller",
    "icon": "stole",
-   "colour": "lemon",
+   "colour": "rose",
    "total": 2,
    "online": 0,
    "months": null,
@@ -17520,7 +17532,7 @@
    "category": "Towels",
    "name": "Towels",
    "icon": "towel",
-   "colour": "sky",
+   "colour": "sand",
    "total": 2,
    "online": 0,
    "months": null,
@@ -17532,7 +17544,7 @@
    "category": "Baby Bibs",
    "name": "Baby Bibs",
    "icon": "shirt",
-   "colour": "lemon",
+   "colour": "rose",
    "total": 1,
    "online": 0,
    "months": [
@@ -17547,7 +17559,7 @@
    "category": "Baby Shawls",
    "name": "Baby shawls",
    "icon": "shawl",
-   "colour": "sky",
+   "colour": "sand",
    "total": 1,
    "online": 0,
    "months": [
@@ -17562,7 +17574,7 @@
    "category": "BABY SHOES",
    "name": "BABY SHOES",
    "icon": "shirt",
-   "colour": "sky",
+   "colour": "sand",
    "total": 1,
    "online": 0,
    "months": null,
@@ -17574,7 +17586,7 @@
    "category": "Casual Pants",
    "name": "Pants",
    "icon": "pants",
-   "colour": "blue",
+   "colour": "mint",
    "total": 1,
    "online": 0,
    "months": [
@@ -17588,18 +17600,6 @@
    "group": "girls",
    "category": "Girls Jersey",
    "name": "Girls Jersey",
-   "icon": "shirt",
-   "colour": "blue",
-   "total": 1,
-   "online": 0,
-   "months": null,
-   "sizes": []
-  },
-  {
-   "key": "girls|GLOVES",
-   "group": "girls",
-   "category": "GLOVES",
-   "name": "GLOVES",
    "icon": "shirt",
    "colour": "mint",
    "total": 1,
@@ -18163,12 +18163,27 @@
    ]
   },
   {
+   "key": "accessories|GLOVES",
+   "group": "accessories",
+   "category": "GLOVES",
+   "name": "GLOVES",
+   "icon": "shirt",
+   "colour": "lemon",
+   "total": 3,
+   "online": 0,
+   "months": null,
+   "sizes": [
+    "Accessories",
+    "GLOVES"
+   ]
+  },
+  {
    "key": "accessories|WAIST COATS",
    "group": "accessories",
    "category": "WAIST COATS",
    "name": "WAIST COATS",
    "icon": "waist",
-   "colour": "peach",
+   "colour": "lilac",
    "total": 3,
    "online": 0,
    "months": null,
@@ -18183,7 +18198,7 @@
    "category": "Accessories",
    "name": "Accessories",
    "icon": "cap",
-   "colour": "peach",
+   "colour": "lilac",
    "total": 2,
    "online": 0,
    "months": null,
@@ -18198,27 +18213,12 @@
    "category": "Gents Caps",
    "name": "Gents Caps",
    "icon": "cap",
-   "colour": "lilac",
+   "colour": "lemon",
    "total": 2,
    "online": 0,
    "months": null,
    "sizes": [
     "STD"
-   ]
-  },
-  {
-   "key": "accessories|GLOVES",
-   "group": "accessories",
-   "category": "GLOVES",
-   "name": "GLOVES",
-   "icon": "shirt",
-   "colour": "sand",
-   "total": 2,
-   "online": 0,
-   "months": null,
-   "sizes": [
-    "boy",
-    "GLOVES"
    ]
   },
   {
