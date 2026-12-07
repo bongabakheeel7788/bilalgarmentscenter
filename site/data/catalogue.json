@@ -1903,7 +1903,7 @@
      "size": "26",
      "colour": "Black",
      "price": 450,
-     "availability": "few"
+     "availability": "out"
     },
     {
      "id": 5317,
@@ -17981,7 +17981,7 @@
    "name": "Sweater",
    "icon": "shirt",
    "colour": "peach",
-   "total": 15,
+   "total": 17,
    "online": 0,
    "months": null,
    "sizes": [
@@ -17990,32 +17990,32 @@
    ]
   },
   {
+   "key": "ladies|Short Jersey",
+   "group": "ladies",
+   "category": "Short Jersey",
+   "name": "Short Jersey",
+   "icon": "shirt",
+   "colour": "lilac",
+   "total": 13,
+   "online": 0,
+   "months": null,
+   "sizes": [
+    "Short Jersey"
+   ]
+  },
+  {
    "key": "ladies|Full Size",
    "group": "ladies",
    "category": "Full Size",
    "name": "Full size",
    "icon": "fullsize",
-   "colour": "blue",
+   "colour": "mint",
    "total": 11,
    "online": 0,
    "months": null,
    "sizes": [
     "Standard Size",
     "L"
-   ]
-  },
-  {
-   "key": "ladies|Short Jersey",
-   "group": "ladies",
-   "category": "Short Jersey",
-   "name": "Short Jersey",
-   "icon": "shirt",
-   "colour": "lemon",
-   "total": 7,
-   "online": 0,
-   "months": null,
-   "sizes": [
-    "Short Jersey"
    ]
   },
   {
@@ -18034,12 +18034,26 @@
    ]
   },
   {
+   "key": "ladies|Long Jersey",
+   "group": "ladies",
+   "category": "Long Jersey",
+   "name": "Long Jersey",
+   "icon": "shirt",
+   "colour": "sky",
+   "total": 3,
+   "online": 0,
+   "months": null,
+   "sizes": [
+    "Long Jersey"
+   ]
+  },
+  {
    "key": "ladies|Mama Size Jersey",
    "group": "ladies",
    "category": "Mama Size Jersey",
    "name": "Mama Size Jersey",
    "icon": "shirt",
-   "colour": "sky",
+   "colour": "sand",
    "total": 3,
    "online": 0,
    "months": null,
@@ -18053,7 +18067,7 @@
    "category": "Socks",
    "name": "Socks",
    "icon": "cap",
-   "colour": "lemon",
+   "colour": "rose",
    "total": 3,
    "online": 0,
    "months": null,
@@ -18067,7 +18081,7 @@
    "category": "Stoller",
    "name": "Stoller",
    "icon": "stole",
-   "colour": "peach",
+   "colour": "lilac",
    "total": 2,
    "online": 0,
    "months": null,
@@ -18081,26 +18095,12 @@
    "category": "Gallace",
    "name": "Gallace",
    "icon": "shirt",
-   "colour": "mint",
-   "total": 1,
-   "online": 0,
-   "months": null,
-   "sizes": [
-    "Baby Accssories"
-   ]
-  },
-  {
-   "key": "ladies|Long Jersey",
-   "group": "ladies",
-   "category": "Long Jersey",
-   "name": "Long Jersey",
-   "icon": "shirt",
    "colour": "peach",
    "total": 1,
    "online": 0,
    "months": null,
    "sizes": [
-    "Long Jersey"
+    "Baby Accssories"
    ]
   },
   {
