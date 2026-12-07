@@ -586,7 +586,7 @@
      "size": "24",
      "colour": "White",
      "price": 2300,
-     "availability": "few"
+     "availability": "out"
     },
     {
      "id": 5726,
@@ -752,7 +752,7 @@
      "size": "24",
      "colour": "brown",
      "price": 2100,
-     "availability": "few"
+     "availability": "out"
     },
     {
      "id": 5713,
@@ -4322,7 +4322,7 @@
      "size": "M",
      "colour": "Grey",
      "price": 1300,
-     "availability": "out"
+     "availability": "few"
     },
     {
      "id": 4257,
@@ -17981,7 +17981,7 @@
    "name": "Sweater",
    "icon": "shirt",
    "colour": "peach",
-   "total": 17,
+   "total": 18,
    "online": 0,
    "months": null,
    "sizes": [
@@ -17996,7 +17996,7 @@
    "name": "Short Jersey",
    "icon": "shirt",
    "colour": "lilac",
-   "total": 13,
+   "total": 14,
    "online": 0,
    "months": null,
    "sizes": [
@@ -18207,12 +18207,27 @@
    ]
   },
   {
+   "key": "accessories|GLOVES",
+   "group": "accessories",
+   "category": "GLOVES",
+   "name": "GLOVES",
+   "icon": "shirt",
+   "colour": "sand",
+   "total": 2,
+   "online": 0,
+   "months": null,
+   "sizes": [
+    "boy",
+    "GLOVES"
+   ]
+  },
+  {
    "key": "accessories|Handkerchief",
    "group": "accessories",
    "category": "Handkerchief",
    "name": "Handkerchiefs",
    "icon": "hanky",
-   "colour": "lilac",
+   "colour": "lemon",
    "total": 2,
    "online": 0,
    "months": null,
@@ -18226,7 +18241,7 @@
    "category": "KNIT WEAR",
    "name": "KNIT WEAR",
    "icon": "shirt",
-   "colour": "blue",
+   "colour": "mint",
    "total": 2,
    "online": 0,
    "months": null,
@@ -18241,7 +18256,7 @@
    "category": "NIKER",
    "name": "NIKER",
    "icon": "shirt",
-   "colour": "mint",
+   "colour": "peach",
    "total": 2,
    "online": 0,
    "months": null,
@@ -18255,27 +18270,13 @@
    "category": "Feeder",
    "name": "Feeder",
    "icon": "shirt",
-   "colour": "peach",
+   "colour": "lilac",
    "total": 1,
    "online": 0,
    "months": null,
    "sizes": [
     "M",
     "L"
-   ]
-  },
-  {
-   "key": "accessories|GLOVES",
-   "group": "accessories",
-   "category": "GLOVES",
-   "name": "GLOVES",
-   "icon": "shirt",
-   "colour": "lilac",
-   "total": 1,
-   "online": 0,
-   "months": null,
-   "sizes": [
-    "GLOVES"
    ]
   },
   {
