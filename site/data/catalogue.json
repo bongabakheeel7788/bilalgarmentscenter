@@ -16939,7 +16939,7 @@
    "name": "Suits",
    "icon": "suit",
    "colour": "blue",
-   "total": 302,
+   "total": 304,
    "online": 77,
    "months": [
     0,
@@ -16984,7 +16984,7 @@
    "name": "Tracksuits",
    "icon": "tracksuit",
    "colour": "sand",
-   "total": 21,
+   "total": 23,
    "online": 0,
    "months": [
     36,
