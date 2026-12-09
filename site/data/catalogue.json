@@ -16969,7 +16969,7 @@
    "name": "Jersey",
    "icon": "shirt",
    "colour": "lilac",
-   "total": 24,
+   "total": 23,
    "online": 0,
    "months": [
     12,
@@ -17209,12 +17209,24 @@
    "sizes": []
   },
   {
+   "key": "boys|Koti",
+   "group": "boys",
+   "category": "Koti",
+   "name": "Koti",
+   "icon": "shirt",
+   "colour": "lemon",
+   "total": 2,
+   "online": 0,
+   "months": null,
+   "sizes": []
+  },
+  {
    "key": "boys|Towels",
    "group": "boys",
    "category": "Towels",
    "name": "Towels",
    "icon": "towel",
-   "colour": "sand",
+   "colour": "blue",
    "total": 2,
    "online": 0,
    "months": null,
@@ -17226,7 +17238,7 @@
    "category": "Uniform Pants",
    "name": "Uniform pants",
    "icon": "uniform",
-   "colour": "lemon",
+   "colour": "rose",
    "total": 2,
    "online": 0,
    "months": null,
@@ -17238,7 +17250,7 @@
    "category": "Waist Pants",
    "name": "Waist Pants",
    "icon": "waist",
-   "colour": "lemon",
+   "colour": "rose",
    "total": 2,
    "online": 0,
    "months": null,
@@ -17250,7 +17262,7 @@
    "category": "Baby Bibs",
    "name": "Baby Bibs",
    "icon": "shirt",
-   "colour": "sand",
+   "colour": "blue",
    "total": 1,
    "online": 0,
    "months": [
@@ -17265,7 +17277,7 @@
    "category": "Baby Shawls",
    "name": "Baby shawls",
    "icon": "shawl",
-   "colour": "mint",
+   "colour": "peach",
    "total": 1,
    "online": 0,
    "months": [
@@ -17280,7 +17292,7 @@
    "category": "BABY SHOES",
    "name": "BABY SHOES",
    "icon": "shirt",
-   "colour": "mint",
+   "colour": "peach",
    "total": 1,
    "online": 0,
    "months": null,
@@ -17292,7 +17304,7 @@
    "category": "Frocks",
    "name": "Frocks",
    "icon": "frock",
-   "colour": "sky",
+   "colour": "sand",
    "total": 1,
    "online": 0,
    "months": [
@@ -17307,25 +17319,13 @@
    "category": "KNIT WEAR",
    "name": "KNIT WEAR",
    "icon": "shirt",
-   "colour": "lilac",
+   "colour": "lemon",
    "total": 1,
    "online": 0,
    "months": [
     6,
     144
    ],
-   "sizes": []
-  },
-  {
-   "key": "boys|Koti",
-   "group": "boys",
-   "category": "Koti",
-   "name": "Koti",
-   "icon": "shirt",
-   "colour": "lemon",
-   "total": 1,
-   "online": 0,
-   "months": null,
    "sizes": []
   },
   {
@@ -17473,27 +17473,12 @@
    "sizes": []
   },
   {
-   "key": "girls|Jersey",
-   "group": "girls",
-   "category": "Jersey",
-   "name": "Jersey",
-   "icon": "shirt",
-   "colour": "blue",
-   "total": 3,
-   "online": 0,
-   "months": [
-    96,
-    144
-   ],
-   "sizes": []
-  },
-  {
    "key": "girls|Baby Kit",
    "group": "girls",
    "category": "Baby Kit",
    "name": "Baby Kit",
    "icon": "babykit",
-   "colour": "mint",
+   "colour": "blue",
    "total": 2,
    "online": 0,
    "months": [
@@ -17508,7 +17493,34 @@
    "category": "GLOVES",
    "name": "GLOVES",
    "icon": "shirt",
+   "colour": "mint",
+   "total": 2,
+   "online": 0,
+   "months": null,
+   "sizes": []
+  },
+  {
+   "key": "girls|Jersey",
+   "group": "girls",
+   "category": "Jersey",
+   "name": "Jersey",
+   "icon": "shirt",
    "colour": "peach",
+   "total": 2,
+   "online": 0,
+   "months": [
+    96,
+    144
+   ],
+   "sizes": []
+  },
+  {
+   "key": "girls|Koti",
+   "group": "girls",
+   "category": "Koti",
+   "name": "Koti",
+   "icon": "shirt",
+   "colour": "lilac",
    "total": 2,
    "online": 0,
    "months": null,
@@ -17520,7 +17532,7 @@
    "category": "Stoller",
    "name": "Stoller",
    "icon": "stole",
-   "colour": "rose",
+   "colour": "sky",
    "total": 2,
    "online": 0,
    "months": null,
@@ -17532,7 +17544,7 @@
    "category": "Towels",
    "name": "Towels",
    "icon": "towel",
-   "colour": "sand",
+   "colour": "blue",
    "total": 2,
    "online": 0,
    "months": null,
@@ -17544,7 +17556,7 @@
    "category": "Baby Bibs",
    "name": "Baby Bibs",
    "icon": "shirt",
-   "colour": "rose",
+   "colour": "sky",
    "total": 1,
    "online": 0,
    "months": [
@@ -17559,7 +17571,7 @@
    "category": "Baby Shawls",
    "name": "Baby shawls",
    "icon": "shawl",
-   "colour": "sand",
+   "colour": "blue",
    "total": 1,
    "online": 0,
    "months": [
@@ -17574,7 +17586,7 @@
    "category": "BABY SHOES",
    "name": "BABY SHOES",
    "icon": "shirt",
-   "colour": "sand",
+   "colour": "blue",
    "total": 1,
    "online": 0,
    "months": null,
@@ -17586,7 +17598,7 @@
    "category": "Casual Pants",
    "name": "Pants",
    "icon": "pants",
-   "colour": "mint",
+   "colour": "peach",
    "total": 1,
    "online": 0,
    "months": [
@@ -17601,7 +17613,7 @@
    "category": "Girls Jersey",
    "name": "Girls Jersey",
    "icon": "shirt",
-   "colour": "mint",
+   "colour": "peach",
    "total": 1,
    "online": 0,
    "months": null,
@@ -17613,25 +17625,13 @@
    "category": "KNIT WEAR",
    "name": "KNIT WEAR",
    "icon": "shirt",
-   "colour": "peach",
+   "colour": "lilac",
    "total": 1,
    "online": 0,
    "months": [
     6,
     144
    ],
-   "sizes": []
-  },
-  {
-   "key": "girls|Koti",
-   "group": "girls",
-   "category": "Koti",
-   "name": "Koti",
-   "icon": "shirt",
-   "colour": "lilac",
-   "total": 1,
-   "online": 0,
-   "months": null,
    "sizes": []
   },
   {
