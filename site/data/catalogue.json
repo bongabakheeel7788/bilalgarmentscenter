@@ -1578,7 +1578,7 @@
      "size": "32",
      "colour": "skin",
      "price": 500,
-     "availability": "few"
+     "availability": "out"
     },
     {
      "id": 7153,
@@ -1613,7 +1613,7 @@
      "size": "34",
      "colour": "Navy Blue",
      "price": 500,
-     "availability": "out"
+     "availability": "few"
     },
     {
      "id": 5333,
@@ -4580,7 +4580,7 @@
      "size": "1",
      "colour": "Sky",
      "price": 1050,
-     "availability": "few"
+     "availability": "out"
     },
     {
      "id": 4247,
