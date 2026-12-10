@@ -10767,7 +10767,7 @@
      "size": "2XL",
      "colour": "Cotton Terry",
      "price": 1700,
-     "availability": "out"
+     "availability": "few"
     }
    ],
    "first_published": "2026-09-18",
@@ -17221,12 +17221,27 @@
    "sizes": []
   },
   {
+   "key": "boys|Tights",
+   "group": "boys",
+   "category": "Tights",
+   "name": "Tights",
+   "icon": "shirt",
+   "colour": "rose",
+   "total": 2,
+   "online": 0,
+   "months": [
+    3,
+    180
+   ],
+   "sizes": []
+  },
+  {
    "key": "boys|Towels",
    "group": "boys",
    "category": "Towels",
    "name": "Towels",
    "icon": "towel",
-   "colour": "blue",
+   "colour": "mint",
    "total": 2,
    "online": 0,
    "months": null,
@@ -17238,7 +17253,7 @@
    "category": "Uniform Pants",
    "name": "Uniform pants",
    "icon": "uniform",
-   "colour": "rose",
+   "colour": "sky",
    "total": 2,
    "online": 0,
    "months": null,
@@ -17250,7 +17265,7 @@
    "category": "Waist Pants",
    "name": "Waist Pants",
    "icon": "waist",
-   "colour": "rose",
+   "colour": "sky",
    "total": 2,
    "online": 0,
    "months": null,
@@ -17262,7 +17277,7 @@
    "category": "Baby Bibs",
    "name": "Baby Bibs",
    "icon": "shirt",
-   "colour": "blue",
+   "colour": "mint",
    "total": 1,
    "online": 0,
    "months": [
@@ -17277,7 +17292,7 @@
    "category": "Baby Shawls",
    "name": "Baby shawls",
    "icon": "shawl",
-   "colour": "peach",
+   "colour": "lilac",
    "total": 1,
    "online": 0,
    "months": [
@@ -17292,7 +17307,7 @@
    "category": "BABY SHOES",
    "name": "BABY SHOES",
    "icon": "shirt",
-   "colour": "peach",
+   "colour": "lilac",
    "total": 1,
    "online": 0,
    "months": null,
@@ -17304,7 +17319,7 @@
    "category": "Frocks",
    "name": "Frocks",
    "icon": "frock",
-   "colour": "sand",
+   "colour": "blue",
    "total": 1,
    "online": 0,
    "months": [
@@ -17319,7 +17334,7 @@
    "category": "KNIT WEAR",
    "name": "KNIT WEAR",
    "icon": "shirt",
-   "colour": "lemon",
+   "colour": "rose",
    "total": 1,
    "online": 0,
    "months": [
@@ -17329,30 +17344,30 @@
    "sizes": []
   },
   {
-   "key": "boys|School Caps",
+   "key": "boys|Sagar High Neck",
    "group": "boys",
-   "category": "School Caps",
-   "name": "School Caps",
-   "icon": "cap",
-   "colour": "peach",
-   "total": 1,
-   "online": 0,
-   "months": null,
-   "sizes": []
-  },
-  {
-   "key": "boys|Tights",
-   "group": "boys",
-   "category": "Tights",
-   "name": "Tights",
+   "category": "Sagar High Neck",
+   "name": "Sagar High Neck",
    "icon": "shirt",
    "colour": "sky",
    "total": 1,
    "online": 0,
    "months": [
-    3,
-    180
+    0,
+    96
    ],
+   "sizes": []
+  },
+  {
+   "key": "boys|School Caps",
+   "group": "boys",
+   "category": "School Caps",
+   "name": "School Caps",
+   "icon": "cap",
+   "colour": "lemon",
+   "total": 1,
+   "online": 0,
+   "months": null,
    "sizes": []
   },
   {
@@ -17361,7 +17376,7 @@
    "category": "UPPER",
    "name": "UPPER",
    "icon": "shirt",
-   "colour": "sand",
+   "colour": "blue",
    "total": 1,
    "online": 0,
    "months": null,
@@ -17539,12 +17554,27 @@
    "sizes": []
   },
   {
+   "key": "girls|Tights",
+   "group": "girls",
+   "category": "Tights",
+   "name": "Tights",
+   "icon": "shirt",
+   "colour": "rose",
+   "total": 2,
+   "online": 0,
+   "months": [
+    3,
+    180
+   ],
+   "sizes": []
+  },
+  {
    "key": "girls|Towels",
    "group": "girls",
    "category": "Towels",
    "name": "Towels",
    "icon": "towel",
-   "colour": "blue",
+   "colour": "mint",
    "total": 2,
    "online": 0,
    "months": null,
@@ -17556,7 +17586,7 @@
    "category": "Baby Bibs",
    "name": "Baby Bibs",
    "icon": "shirt",
-   "colour": "sky",
+   "colour": "sand",
    "total": 1,
    "online": 0,
    "months": [
@@ -17571,7 +17601,7 @@
    "category": "Baby Shawls",
    "name": "Baby shawls",
    "icon": "shawl",
-   "colour": "blue",
+   "colour": "mint",
    "total": 1,
    "online": 0,
    "months": [
@@ -17586,7 +17616,7 @@
    "category": "BABY SHOES",
    "name": "BABY SHOES",
    "icon": "shirt",
-   "colour": "blue",
+   "colour": "mint",
    "total": 1,
    "online": 0,
    "months": null,
@@ -17598,7 +17628,7 @@
    "category": "Casual Pants",
    "name": "Pants",
    "icon": "pants",
-   "colour": "peach",
+   "colour": "lilac",
    "total": 1,
    "online": 0,
    "months": [
@@ -17613,7 +17643,7 @@
    "category": "Girls Jersey",
    "name": "Girls Jersey",
    "icon": "shirt",
-   "colour": "peach",
+   "colour": "lilac",
    "total": 1,
    "online": 0,
    "months": null,
@@ -17625,7 +17655,7 @@
    "category": "KNIT WEAR",
    "name": "KNIT WEAR",
    "icon": "shirt",
-   "colour": "lilac",
+   "colour": "lemon",
    "total": 1,
    "online": 0,
    "months": [
@@ -17640,10 +17670,25 @@
    "category": "Long Jersey",
    "name": "Long Jersey",
    "icon": "shirt",
-   "colour": "lemon",
+   "colour": "rose",
    "total": 1,
    "online": 0,
    "months": null,
+   "sizes": []
+  },
+  {
+   "key": "girls|Sagar High Neck",
+   "group": "girls",
+   "category": "Sagar High Neck",
+   "name": "Sagar High Neck",
+   "icon": "shirt",
+   "colour": "sky",
+   "total": 1,
+   "online": 0,
+   "months": [
+    0,
+    96
+   ],
    "sizes": []
   },
   {
@@ -17652,7 +17697,7 @@
    "category": "Scarf",
    "name": "Scarf",
    "icon": "stole",
-   "colour": "sand",
+   "colour": "mint",
    "total": 1,
    "online": 0,
    "months": null,
@@ -17664,7 +17709,7 @@
    "category": "School Caps",
    "name": "School Caps",
    "icon": "cap",
-   "colour": "lilac",
+   "colour": "rose",
    "total": 1,
    "online": 0,
    "months": null,
@@ -17676,7 +17721,7 @@
    "category": "School Shawal",
    "name": "School Shawal",
    "icon": "shirt",
-   "colour": "sand",
+   "colour": "mint",
    "total": 1,
    "online": 0,
    "months": null,
@@ -17688,25 +17733,10 @@
    "category": "Short Jersey",
    "name": "Short Jersey",
    "icon": "shirt",
-   "colour": "blue",
+   "colour": "peach",
    "total": 1,
    "online": 0,
    "months": null,
-   "sizes": []
-  },
-  {
-   "key": "girls|Tights",
-   "group": "girls",
-   "category": "Tights",
-   "name": "Tights",
-   "icon": "shirt",
-   "colour": "mint",
-   "total": 1,
-   "online": 0,
-   "months": [
-    3,
-    180
-   ],
    "sizes": []
   },
   {
@@ -17715,7 +17745,7 @@
    "category": "Tracksuit",
    "name": "Tracksuits",
    "icon": "tracksuit",
-   "colour": "rose",
+   "colour": "sky",
    "total": 1,
    "online": 0,
    "months": [
@@ -17784,12 +17814,27 @@
    ]
   },
   {
+   "key": "gents|Socks",
+   "group": "gents",
+   "category": "Socks",
+   "name": "Socks",
+   "icon": "cap",
+   "colour": "peach",
+   "total": 3,
+   "online": 0,
+   "months": null,
+   "sizes": [
+    "STD",
+    "FULL SIZE"
+   ]
+  },
+  {
    "key": "gents|Tracksuit",
    "group": "gents",
    "category": "Tracksuit",
    "name": "Tracksuits",
    "icon": "tracksuit",
-   "colour": "blue",
+   "colour": "mint",
    "total": 3,
    "online": 0,
    "months": null,
@@ -17804,7 +17849,7 @@
    "category": "WAIST COATS",
    "name": "WAIST COATS",
    "icon": "waist",
-   "colour": "lemon",
+   "colour": "rose",
    "total": 3,
    "online": 0,
    "months": null,
@@ -17819,7 +17864,7 @@
    "category": "Accessories",
    "name": "Accessories",
    "icon": "cap",
-   "colour": "lemon",
+   "colour": "rose",
    "total": 2,
    "online": 0,
    "months": null,
@@ -17834,7 +17879,7 @@
    "category": "Mens Jersey",
    "name": "Mens Jersey",
    "icon": "shirt",
-   "colour": "blue",
+   "colour": "mint",
    "total": 2,
    "online": 0,
    "months": null,
@@ -17848,27 +17893,12 @@
    "category": "NIKER",
    "name": "NIKER",
    "icon": "shirt",
-   "colour": "mint",
+   "colour": "peach",
    "total": 2,
    "online": 0,
    "months": null,
    "sizes": [
     "NIKER"
-   ]
-  },
-  {
-   "key": "gents|Socks",
-   "group": "gents",
-   "category": "Socks",
-   "name": "Socks",
-   "icon": "cap",
-   "colour": "sand",
-   "total": 2,
-   "online": 0,
-   "months": null,
-   "sizes": [
-    "Socks",
-    "FULL SIZE"
    ]
   },
   {
@@ -18104,12 +18134,26 @@
    ]
   },
   {
+   "key": "ladies|Half socks",
+   "group": "ladies",
+   "category": "Half socks",
+   "name": "Half socks",
+   "icon": "cap",
+   "colour": "blue",
+   "total": 1,
+   "online": 0,
+   "months": null,
+   "sizes": [
+    "STD"
+   ]
+  },
+  {
    "key": "ladies|Matha Patti",
    "group": "ladies",
    "category": "Matha Patti",
    "name": "Matha Patti",
    "icon": "shirt",
-   "colour": "lilac",
+   "colour": "lemon",
    "total": 1,
    "online": 0,
    "months": null,
@@ -18139,11 +18183,11 @@
    "name": "Socks",
    "icon": "cap",
    "colour": "sand",
-   "total": 12,
+   "total": 13,
    "online": 0,
    "months": null,
    "sizes": [
-    "S",
+    "STD",
     "FULL SIZE"
    ]
   },
@@ -18222,12 +18266,27 @@
    ]
   },
   {
+   "key": "accessories|Half socks",
+   "group": "accessories",
+   "category": "Half socks",
+   "name": "Half socks",
+   "icon": "cap",
+   "colour": "rose",
+   "total": 2,
+   "online": 0,
+   "months": null,
+   "sizes": [
+    "STD",
+    "FULL SIZE"
+   ]
+  },
+  {
    "key": "accessories|Handkerchief",
    "group": "accessories",
    "category": "Handkerchief",
    "name": "Handkerchiefs",
    "icon": "hanky",
-   "colour": "lemon",
+   "colour": "rose",
    "total": 2,
    "online": 0,
    "months": null,
@@ -18241,7 +18300,7 @@
    "category": "KNIT WEAR",
    "name": "KNIT WEAR",
    "icon": "shirt",
-   "colour": "mint",
+   "colour": "peach",
    "total": 2,
    "online": 0,
    "months": null,
@@ -18256,7 +18315,7 @@
    "category": "NIKER",
    "name": "NIKER",
    "icon": "shirt",
-   "colour": "peach",
+   "colour": "lilac",
    "total": 2,
    "online": 0,
    "months": null,
@@ -18270,27 +18329,13 @@
    "category": "Feeder",
    "name": "Feeder",
    "icon": "shirt",
-   "colour": "lilac",
+   "colour": "lemon",
    "total": 1,
    "online": 0,
    "months": null,
    "sizes": [
     "M",
     "L"
-   ]
-  },
-  {
-   "key": "accessories|Half socks",
-   "group": "accessories",
-   "category": "Half socks",
-   "name": "Half socks",
-   "icon": "cap",
-   "colour": "mint",
-   "total": 1,
-   "online": 0,
-   "months": null,
-   "sizes": [
-    "FULL SIZE"
    ]
   },
   {
