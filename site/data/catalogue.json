@@ -6216,7 +6216,7 @@
      "size": "1",
      "colour": "Blue",
      "price": 900,
-     "availability": "few"
+     "availability": "out"
     },
     {
      "id": 3365,
@@ -10760,7 +10760,7 @@
      "size": "XL",
      "colour": "Cotton Terry",
      "price": 1700,
-     "availability": "few"
+     "availability": "out"
     },
     {
      "id": 974,
