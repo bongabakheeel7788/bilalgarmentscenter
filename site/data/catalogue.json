@@ -1536,7 +1536,7 @@
      "size": "30",
      "colour": "White",
      "price": 500,
-     "availability": "few"
+     "availability": "out"
     },
     {
      "id": 5338,
@@ -17209,12 +17209,27 @@
    "sizes": []
   },
   {
+   "key": "boys|KNIT WEAR",
+   "group": "boys",
+   "category": "KNIT WEAR",
+   "name": "KNIT WEAR",
+   "icon": "shirt",
+   "colour": "lemon",
+   "total": 2,
+   "online": 0,
+   "months": [
+    6,
+    144
+   ],
+   "sizes": []
+  },
+  {
    "key": "boys|Koti",
    "group": "boys",
    "category": "Koti",
    "name": "Koti",
    "icon": "shirt",
-   "colour": "lemon",
+   "colour": "rose",
    "total": 2,
    "online": 0,
    "months": null,
@@ -17226,7 +17241,7 @@
    "category": "Tights",
    "name": "Tights",
    "icon": "shirt",
-   "colour": "rose",
+   "colour": "sky",
    "total": 2,
    "online": 0,
    "months": [
@@ -17241,7 +17256,7 @@
    "category": "Towels",
    "name": "Towels",
    "icon": "towel",
-   "colour": "mint",
+   "colour": "peach",
    "total": 2,
    "online": 0,
    "months": null,
@@ -17253,7 +17268,7 @@
    "category": "Uniform Pants",
    "name": "Uniform pants",
    "icon": "uniform",
-   "colour": "sky",
+   "colour": "sand",
    "total": 2,
    "online": 0,
    "months": null,
@@ -17265,7 +17280,7 @@
    "category": "Waist Pants",
    "name": "Waist Pants",
    "icon": "waist",
-   "colour": "sky",
+   "colour": "sand",
    "total": 2,
    "online": 0,
    "months": null,
@@ -17277,7 +17292,7 @@
    "category": "Baby Bibs",
    "name": "Baby Bibs",
    "icon": "shirt",
-   "colour": "mint",
+   "colour": "peach",
    "total": 1,
    "online": 0,
    "months": [
@@ -17292,7 +17307,7 @@
    "category": "Baby Shawls",
    "name": "Baby shawls",
    "icon": "shawl",
-   "colour": "lilac",
+   "colour": "lemon",
    "total": 1,
    "online": 0,
    "months": [
@@ -17307,7 +17322,7 @@
    "category": "BABY SHOES",
    "name": "BABY SHOES",
    "icon": "shirt",
-   "colour": "lilac",
+   "colour": "lemon",
    "total": 1,
    "online": 0,
    "months": null,
@@ -17319,27 +17334,12 @@
    "category": "Frocks",
    "name": "Frocks",
    "icon": "frock",
-   "colour": "blue",
+   "colour": "mint",
    "total": 1,
    "online": 0,
    "months": [
     60,
     132
-   ],
-   "sizes": []
-  },
-  {
-   "key": "boys|KNIT WEAR",
-   "group": "boys",
-   "category": "KNIT WEAR",
-   "name": "KNIT WEAR",
-   "icon": "shirt",
-   "colour": "rose",
-   "total": 1,
-   "online": 0,
-   "months": [
-    6,
-    144
    ],
    "sizes": []
   },
@@ -17530,12 +17530,27 @@
    "sizes": []
   },
   {
+   "key": "girls|KNIT WEAR",
+   "group": "girls",
+   "category": "KNIT WEAR",
+   "name": "KNIT WEAR",
+   "icon": "shirt",
+   "colour": "lilac",
+   "total": 2,
+   "online": 0,
+   "months": [
+    6,
+    144
+   ],
+   "sizes": []
+  },
+  {
    "key": "girls|Koti",
    "group": "girls",
    "category": "Koti",
    "name": "Koti",
    "icon": "shirt",
-   "colour": "lilac",
+   "colour": "lemon",
    "total": 2,
    "online": 0,
    "months": null,
@@ -17547,7 +17562,7 @@
    "category": "Stoller",
    "name": "Stoller",
    "icon": "stole",
-   "colour": "sky",
+   "colour": "sand",
    "total": 2,
    "online": 0,
    "months": null,
@@ -17559,7 +17574,7 @@
    "category": "Tights",
    "name": "Tights",
    "icon": "shirt",
-   "colour": "rose",
+   "colour": "sky",
    "total": 2,
    "online": 0,
    "months": [
@@ -17574,7 +17589,7 @@
    "category": "Towels",
    "name": "Towels",
    "icon": "towel",
-   "colour": "mint",
+   "colour": "peach",
    "total": 2,
    "online": 0,
    "months": null,
@@ -17586,7 +17601,7 @@
    "category": "Baby Bibs",
    "name": "Baby Bibs",
    "icon": "shirt",
-   "colour": "sand",
+   "colour": "blue",
    "total": 1,
    "online": 0,
    "months": [
@@ -17601,7 +17616,7 @@
    "category": "Baby Shawls",
    "name": "Baby shawls",
    "icon": "shawl",
-   "colour": "mint",
+   "colour": "peach",
    "total": 1,
    "online": 0,
    "months": [
@@ -17616,7 +17631,7 @@
    "category": "BABY SHOES",
    "name": "BABY SHOES",
    "icon": "shirt",
-   "colour": "mint",
+   "colour": "peach",
    "total": 1,
    "online": 0,
    "months": null,
@@ -17628,7 +17643,7 @@
    "category": "Casual Pants",
    "name": "Pants",
    "icon": "pants",
-   "colour": "lilac",
+   "colour": "lemon",
    "total": 1,
    "online": 0,
    "months": [
@@ -17643,25 +17658,10 @@
    "category": "Girls Jersey",
    "name": "Girls Jersey",
    "icon": "shirt",
-   "colour": "lilac",
-   "total": 1,
-   "online": 0,
-   "months": null,
-   "sizes": []
-  },
-  {
-   "key": "girls|KNIT WEAR",
-   "group": "girls",
-   "category": "KNIT WEAR",
-   "name": "KNIT WEAR",
-   "icon": "shirt",
    "colour": "lemon",
    "total": 1,
    "online": 0,
-   "months": [
-    6,
-    144
-   ],
+   "months": null,
    "sizes": []
   },
   {
@@ -18222,12 +18222,27 @@
    ]
   },
   {
+   "key": "accessories|KNIT WEAR",
+   "group": "accessories",
+   "category": "KNIT WEAR",
+   "name": "KNIT WEAR",
+   "icon": "shirt",
+   "colour": "rose",
+   "total": 3,
+   "online": 0,
+   "months": null,
+   "sizes": [
+    "16",
+    "XL / 44"
+   ]
+  },
+  {
    "key": "accessories|WAIST COATS",
    "group": "accessories",
    "category": "WAIST COATS",
    "name": "WAIST COATS",
    "icon": "waist",
-   "colour": "lilac",
+   "colour": "lemon",
    "total": 3,
    "online": 0,
    "months": null,
@@ -18242,7 +18257,7 @@
    "category": "Accessories",
    "name": "Accessories",
    "icon": "cap",
-   "colour": "lilac",
+   "colour": "lemon",
    "total": 2,
    "online": 0,
    "months": null,
@@ -18257,7 +18272,7 @@
    "category": "Gents Caps",
    "name": "Gents Caps",
    "icon": "cap",
-   "colour": "lemon",
+   "colour": "rose",
    "total": 2,
    "online": 0,
    "months": null,
@@ -18271,7 +18286,7 @@
    "category": "Half socks",
    "name": "Half socks",
    "icon": "cap",
-   "colour": "rose",
+   "colour": "sky",
    "total": 2,
    "online": 0,
    "months": null,
@@ -18286,27 +18301,12 @@
    "category": "Handkerchief",
    "name": "Handkerchiefs",
    "icon": "hanky",
-   "colour": "rose",
+   "colour": "sky",
    "total": 2,
    "online": 0,
    "months": null,
    "sizes": [
     "Handkerchief"
-   ]
-  },
-  {
-   "key": "accessories|KNIT WEAR",
-   "group": "accessories",
-   "category": "KNIT WEAR",
-   "name": "KNIT WEAR",
-   "icon": "shirt",
-   "colour": "peach",
-   "total": 2,
-   "online": 0,
-   "months": null,
-   "sizes": [
-    "16",
-    "XL / 44"
    ]
   },
   {
