@@ -4580,7 +4580,7 @@
      "size": "1",
      "colour": "Sky",
      "price": 1050,
-     "availability": "few"
+     "availability": "out"
     },
     {
      "id": 4247,
@@ -16939,7 +16939,7 @@
    "name": "Suits",
    "icon": "suit",
    "colour": "blue",
-   "total": 319,
+   "total": 321,
    "online": 77,
    "months": [
     0,
@@ -16963,32 +16963,32 @@
    "sizes": []
   },
   {
-   "key": "boys|Jersey",
-   "group": "boys",
-   "category": "Jersey",
-   "name": "Jersey",
-   "icon": "shirt",
-   "colour": "lilac",
-   "total": 23,
-   "online": 0,
-   "months": [
-    12,
-    216
-   ],
-   "sizes": []
-  },
-  {
    "key": "boys|Tracksuit",
    "group": "boys",
    "category": "Tracksuit",
    "name": "Tracksuits",
    "icon": "tracksuit",
-   "colour": "sand",
-   "total": 23,
+   "colour": "sky",
+   "total": 28,
    "online": 0,
    "months": [
     36,
     168
+   ],
+   "sizes": []
+  },
+  {
+   "key": "boys|Jersey",
+   "group": "boys",
+   "category": "Jersey",
+   "name": "Jersey",
+   "icon": "shirt",
+   "colour": "lemon",
+   "total": 23,
+   "online": 0,
+   "months": [
+    12,
+    216
    ],
    "sizes": []
   },
