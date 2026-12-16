@@ -892,7 +892,7 @@
      "size": "34",
      "colour": "brown",
      "price": 2200,
-     "availability": "few"
+     "availability": "out"
     },
     {
      "id": 5718,
@@ -16984,7 +16984,7 @@
    "name": "Jersey",
    "icon": "shirt",
    "colour": "lemon",
-   "total": 23,
+   "total": 22,
    "online": 0,
    "months": [
     12,
@@ -17341,12 +17341,24 @@
    "sizes": []
   },
   {
+   "key": "boys|Boys Jersey",
+   "group": "boys",
+   "category": "Boys Jersey",
+   "name": "Boys Jersey",
+   "icon": "shirt",
+   "colour": "sky",
+   "total": 1,
+   "online": 0,
+   "months": null,
+   "sizes": []
+  },
+  {
    "key": "boys|Frocks",
    "group": "boys",
    "category": "Frocks",
    "name": "Frocks",
    "icon": "frock",
-   "colour": "peach",
+   "colour": "lilac",
    "total": 1,
    "online": 0,
    "months": [
@@ -17361,7 +17373,7 @@
    "category": "Sagar High Neck",
    "name": "Sagar High Neck",
    "icon": "shirt",
-   "colour": "sand",
+   "colour": "blue",
    "total": 1,
    "online": 0,
    "months": [
@@ -17376,7 +17388,7 @@
    "category": "School Caps",
    "name": "School Caps",
    "icon": "cap",
-   "colour": "rose",
+   "colour": "sky",
    "total": 1,
    "online": 0,
    "months": null,
