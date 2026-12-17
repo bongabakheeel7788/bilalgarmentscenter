@@ -11147,7 +11147,7 @@
      "size": "32",
      "colour": "Washable",
      "price": 700,
-     "availability": "in"
+     "availability": "few"
     },
     {
      "id": 673,
@@ -16939,7 +16939,7 @@
    "name": "Suits",
    "icon": "suit",
    "colour": "blue",
-   "total": 322,
+   "total": 323,
    "online": 77,
    "months": [
     0,
@@ -17137,12 +17137,24 @@
    "sizes": []
   },
   {
+   "key": "boys|Boys Jersey",
+   "group": "boys",
+   "category": "Boys Jersey",
+   "name": "Boys Jersey",
+   "icon": "shirt",
+   "colour": "sand",
+   "total": 4,
+   "online": 0,
+   "months": null,
+   "sizes": []
+  },
+  {
    "key": "boys|High Neck",
    "group": "boys",
    "category": "High Neck",
    "name": "High Neck",
    "icon": "shirt",
-   "colour": "sand",
+   "colour": "blue",
    "total": 4,
    "online": 0,
    "months": [
@@ -17157,7 +17169,7 @@
    "category": "UPPER",
    "name": "UPPER",
    "icon": "shirt",
-   "colour": "blue",
+   "colour": "mint",
    "total": 4,
    "online": 0,
    "months": null,
@@ -17169,25 +17181,13 @@
    "category": "Blanket",
    "name": "Blanket",
    "icon": "shawl",
-   "colour": "peach",
+   "colour": "lilac",
    "total": 3,
    "online": 0,
    "months": [
     0,
     24
    ],
-   "sizes": []
-  },
-  {
-   "key": "boys|Boys Jersey",
-   "group": "boys",
-   "category": "Boys Jersey",
-   "name": "Boys Jersey",
-   "icon": "shirt",
-   "colour": "peach",
-   "total": 3,
-   "online": 0,
-   "months": null,
    "sizes": []
   },
   {
@@ -17515,12 +17515,24 @@
    "sizes": []
   },
   {
+   "key": "girls|Girls Jersey",
+   "group": "girls",
+   "category": "Girls Jersey",
+   "name": "Girls Jersey",
+   "icon": "shirt",
+   "colour": "mint",
+   "total": 2,
+   "online": 0,
+   "months": null,
+   "sizes": []
+  },
+  {
    "key": "girls|GLOVES",
    "group": "girls",
    "category": "GLOVES",
    "name": "GLOVES",
    "icon": "shirt",
-   "colour": "mint",
+   "colour": "peach",
    "total": 2,
    "online": 0,
    "months": null,
@@ -17532,7 +17544,7 @@
    "category": "Jersey",
    "name": "Jersey",
    "icon": "shirt",
-   "colour": "peach",
+   "colour": "lilac",
    "total": 2,
    "online": 0,
    "months": [
@@ -17547,7 +17559,7 @@
    "category": "KNIT WEAR",
    "name": "KNIT WEAR",
    "icon": "shirt",
-   "colour": "lilac",
+   "colour": "lemon",
    "total": 2,
    "online": 0,
    "months": [
@@ -17562,7 +17574,7 @@
    "category": "Koti",
    "name": "Koti",
    "icon": "shirt",
-   "colour": "lemon",
+   "colour": "rose",
    "total": 2,
    "online": 0,
    "months": null,
@@ -17574,7 +17586,7 @@
    "category": "Stoller",
    "name": "Stoller",
    "icon": "stole",
-   "colour": "sand",
+   "colour": "blue",
    "total": 2,
    "online": 0,
    "months": null,
@@ -17586,7 +17598,7 @@
    "category": "Tights",
    "name": "Tights",
    "icon": "shirt",
-   "colour": "sky",
+   "colour": "sand",
    "total": 2,
    "online": 0,
    "months": [
@@ -17601,7 +17613,7 @@
    "category": "Towels",
    "name": "Towels",
    "icon": "towel",
-   "colour": "peach",
+   "colour": "lilac",
    "total": 2,
    "online": 0,
    "months": null,
@@ -17613,7 +17625,7 @@
    "category": "Baby Bibs",
    "name": "Baby Bibs",
    "icon": "shirt",
-   "colour": "blue",
+   "colour": "mint",
    "total": 1,
    "online": 0,
    "months": [
@@ -17628,7 +17640,7 @@
    "category": "Baby Shawls",
    "name": "Baby shawls",
    "icon": "shawl",
-   "colour": "peach",
+   "colour": "lilac",
    "total": 1,
    "online": 0,
    "months": [
@@ -17643,7 +17655,7 @@
    "category": "BABY SHOES",
    "name": "BABY SHOES",
    "icon": "shirt",
-   "colour": "peach",
+   "colour": "lilac",
    "total": 1,
    "online": 0,
    "months": null,
@@ -17655,25 +17667,13 @@
    "category": "Casual Pants",
    "name": "Pants",
    "icon": "pants",
-   "colour": "lemon",
+   "colour": "rose",
    "total": 1,
    "online": 0,
    "months": [
     60,
     168
    ],
-   "sizes": []
-  },
-  {
-   "key": "girls|Girls Jersey",
-   "group": "girls",
-   "category": "Girls Jersey",
-   "name": "Girls Jersey",
-   "icon": "shirt",
-   "colour": "lemon",
-   "total": 1,
-   "online": 0,
-   "months": null,
    "sizes": []
   },
   {
@@ -17773,7 +17773,7 @@
    "name": "Shirts",
    "icon": "shirt",
    "colour": "mint",
-   "total": 12,
+   "total": 13,
    "online": 0,
    "months": null,
    "sizes": [
