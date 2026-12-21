@@ -1508,7 +1508,7 @@
      "size": "30",
      "colour": "Off White",
      "price": 500,
-     "availability": "few"
+     "availability": "out"
     },
     {
      "id": 5334,
@@ -6230,7 +6230,7 @@
      "size": "1",
      "colour": "Dark Brown",
      "price": 900,
-     "availability": "few"
+     "availability": "out"
     },
     {
      "id": 3363,
