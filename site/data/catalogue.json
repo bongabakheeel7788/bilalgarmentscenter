@@ -885,7 +885,7 @@
      "size": "34",
      "colour": "Black",
      "price": 2200,
-     "availability": "few"
+     "availability": "out"
     },
     {
      "id": 5724,
@@ -4074,7 +4074,7 @@
      "size": "L",
      "colour": "brown",
      "price": 1800,
-     "availability": "few"
+     "availability": "out"
     },
     {
      "id": 4278,
@@ -12111,7 +12111,7 @@
      "size": "24",
      "colour": "Standard",
      "price": 700,
-     "availability": "few"
+     "availability": "out"
     },
     {
      "id": 513,
