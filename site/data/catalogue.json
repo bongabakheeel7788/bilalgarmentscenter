@@ -1323,7 +1323,7 @@
      "size": "Zero",
      "colour": "Off White",
      "price": 250,
-     "availability": "in"
+     "availability": "few"
     },
     {
      "id": 5342,
@@ -1337,7 +1337,7 @@
      "size": "Zero",
      "colour": "skin",
      "price": 250,
-     "availability": "few"
+     "availability": "out"
     },
     {
      "id": 7151,
