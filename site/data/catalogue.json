@@ -4719,7 +4719,7 @@
      "size": "2",
      "colour": "Grey",
      "price": 1000,
-     "availability": "out"
+     "availability": "few"
     },
     {
      "id": 4242,
@@ -11133,21 +11133,21 @@
      "size": "28",
      "colour": "Washable",
      "price": 650,
-     "availability": "out"
+     "availability": "few"
     },
     {
      "id": 671,
      "size": "30",
      "colour": "Washable",
      "price": 700,
-     "availability": "out"
+     "availability": "few"
     },
     {
      "id": 672,
      "size": "32",
      "colour": "Washable",
      "price": 700,
-     "availability": "few"
+     "availability": "in"
     },
     {
      "id": 673,
