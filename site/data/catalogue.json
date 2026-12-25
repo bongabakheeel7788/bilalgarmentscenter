@@ -17050,32 +17050,32 @@
    "sizes": []
   },
   {
-   "key": "boys|Belts",
-   "group": "boys",
-   "category": "Belts",
-   "name": "Belts",
-   "icon": "cap",
-   "colour": "sky",
-   "total": 7,
-   "online": 0,
-   "months": [
-    48,
-    216
-   ],
-   "sizes": []
-  },
-  {
    "key": "boys|Socks",
    "group": "boys",
    "category": "Socks",
    "name": "Socks",
    "icon": "cap",
-   "colour": "sand",
-   "total": 7,
+   "colour": "sky",
+   "total": 9,
    "online": 0,
    "months": [
     0,
     120
+   ],
+   "sizes": []
+  },
+  {
+   "key": "boys|Belts",
+   "group": "boys",
+   "category": "Belts",
+   "name": "Belts",
+   "icon": "cap",
+   "colour": "sand",
+   "total": 7,
+   "online": 0,
+   "months": [
+    48,
+    216
    ],
    "sizes": []
   },
@@ -17446,7 +17446,7 @@
    "name": "Socks",
    "icon": "cap",
    "colour": "mint",
-   "total": 7,
+   "total": 9,
    "online": 0,
    "months": [
     0,
@@ -18105,31 +18105,32 @@
    ]
   },
   {
-   "key": "ladies|Long Jersey",
-   "group": "ladies",
-   "category": "Long Jersey",
-   "name": "Long Jersey",
-   "icon": "shirt",
-   "colour": "sand",
-   "total": 3,
-   "online": 0,
-   "months": null,
-   "sizes": [
-    "Long Jersey"
-   ]
-  },
-  {
    "key": "ladies|Socks",
    "group": "ladies",
    "category": "Socks",
    "name": "Socks",
    "icon": "cap",
-   "colour": "rose",
+   "colour": "lemon",
+   "total": 4,
+   "online": 0,
+   "months": null,
+   "sizes": [
+    "STD",
+    "Socks"
+   ]
+  },
+  {
+   "key": "ladies|Long Jersey",
+   "group": "ladies",
+   "category": "Long Jersey",
+   "name": "Long Jersey",
+   "icon": "shirt",
+   "colour": "blue",
    "total": 3,
    "online": 0,
    "months": null,
    "sizes": [
-    "Socks"
+    "Long Jersey"
    ]
   },
   {
@@ -18203,33 +18204,33 @@
    ]
   },
   {
+   "key": "accessories|Socks",
+   "group": "accessories",
+   "category": "Socks",
+   "name": "Socks",
+   "icon": "cap",
+   "colour": "sky",
+   "total": 16,
+   "online": 0,
+   "months": null,
+   "sizes": [
+    "STD",
+    "FULL SIZE"
+   ]
+  },
+  {
    "key": "accessories|Towels",
    "group": "accessories",
    "category": "Towels",
    "name": "Towels",
    "icon": "towel",
-   "colour": "lemon",
+   "colour": "rose",
    "total": 14,
    "online": 0,
    "months": null,
    "sizes": [
     "12/12",
     "Pack of 6"
-   ]
-  },
-  {
-   "key": "accessories|Socks",
-   "group": "accessories",
-   "category": "Socks",
-   "name": "Socks",
-   "icon": "cap",
-   "colour": "sand",
-   "total": 13,
-   "online": 0,
-   "months": null,
-   "sizes": [
-    "STD",
-    "FULL SIZE"
    ]
   },
   {
