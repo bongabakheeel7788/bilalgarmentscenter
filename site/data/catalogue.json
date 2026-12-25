@@ -1613,7 +1613,7 @@
      "size": "34",
      "colour": "Navy Blue",
      "price": 500,
-     "availability": "few"
+     "availability": "out"
     },
     {
      "id": 5333,
@@ -4046,7 +4046,7 @@
      "size": "S",
      "colour": "brown",
      "price": 1800,
-     "availability": "few"
+     "availability": "out"
     },
     {
      "id": 4276,
@@ -16939,7 +16939,7 @@
    "name": "Suits",
    "icon": "suit",
    "colour": "blue",
-   "total": 328,
+   "total": 334,
    "online": 77,
    "months": [
     0,
@@ -17401,7 +17401,7 @@
    "name": "Suits",
    "icon": "suit",
    "colour": "blue",
-   "total": 349,
+   "total": 352,
    "online": 59,
    "months": [
     0,
@@ -17662,10 +17662,10 @@
    "sizes": []
   },
   {
-   "key": "girls|Casual Pants",
+   "key": "girls|Girls Pant",
    "group": "girls",
-   "category": "Casual Pants",
-   "name": "Pants",
+   "category": "Girls Pant",
+   "name": "Girls Pant",
    "icon": "pants",
    "colour": "rose",
    "total": 1,
