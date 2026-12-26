@@ -11119,28 +11119,28 @@
      "size": "24",
      "colour": "Washable",
      "price": 650,
-     "availability": "out"
+     "availability": "in"
     },
     {
      "id": 669,
      "size": "26",
      "colour": "Washable",
      "price": 650,
-     "availability": "few"
+     "availability": "in"
     },
     {
      "id": 670,
      "size": "28",
      "colour": "Washable",
      "price": 650,
-     "availability": "few"
+     "availability": "in"
     },
     {
      "id": 671,
      "size": "30",
      "colour": "Washable",
      "price": 700,
-     "availability": "few"
+     "availability": "in"
     },
     {
      "id": 672,
