@@ -4587,7 +4587,7 @@
      "size": "1",
      "colour": "Yellow",
      "price": 1050,
-     "availability": "out"
+     "availability": "few"
     },
     {
      "id": 4250,
@@ -17014,7 +17014,7 @@
    "name": "Shalwar Kameez",
    "icon": "shalwar",
    "colour": "blue",
-   "total": 16,
+   "total": 17,
    "online": 0,
    "months": [
     12,
