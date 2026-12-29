@@ -10767,7 +10767,7 @@
      "size": "2XL",
      "colour": "Cotton Terry",
      "price": 1700,
-     "availability": "few"
+     "availability": "out"
     }
    ],
    "first_published": "2026-09-18",
@@ -17065,12 +17065,27 @@
    "sizes": []
   },
   {
+   "key": "boys|Baggy Pent",
+   "group": "boys",
+   "category": "Baggy Pent",
+   "name": "Baggy Pent",
+   "icon": "shirt",
+   "colour": "peach",
+   "total": 8,
+   "online": 0,
+   "months": [
+    48,
+    144
+   ],
+   "sizes": []
+  },
+  {
    "key": "boys|Belts",
    "group": "boys",
    "category": "Belts",
    "name": "Belts",
    "icon": "cap",
-   "colour": "sand",
+   "colour": "blue",
    "total": 7,
    "online": 0,
    "months": [
@@ -17080,25 +17095,13 @@
    "sizes": []
   },
   {
-   "key": "boys|Uniform Shirts",
-   "group": "boys",
-   "category": "Uniform Shirts",
-   "name": "Uniform shirts",
-   "icon": "uniform",
-   "colour": "peach",
-   "total": 6,
-   "online": 0,
-   "months": null,
-   "sizes": []
-  },
-  {
    "key": "boys|Narrow Pent",
    "group": "boys",
    "category": "Narrow Pent",
    "name": "Narrow Pent",
    "icon": "shirt",
    "colour": "lemon",
-   "total": 5,
+   "total": 6,
    "online": 2,
    "months": [
     36,
@@ -17107,12 +17110,24 @@
    "sizes": []
   },
   {
+   "key": "boys|Uniform Shirts",
+   "group": "boys",
+   "category": "Uniform Shirts",
+   "name": "Uniform shirts",
+   "icon": "uniform",
+   "colour": "lemon",
+   "total": 6,
+   "online": 0,
+   "months": null,
+   "sizes": []
+  },
+  {
    "key": "boys|Pent coat",
    "group": "boys",
    "category": "Pent coat",
    "name": "Pent coat",
    "icon": "shirt",
-   "colour": "rose",
+   "colour": "sky",
    "total": 5,
    "online": 0,
    "months": [
@@ -17127,7 +17142,7 @@
    "category": "Round Neck",
    "name": "Round Neck",
    "icon": "shirt",
-   "colour": "sky",
+   "colour": "sand",
    "total": 5,
    "online": 4,
    "months": [
@@ -17142,7 +17157,7 @@
    "category": "Boys Jersey",
    "name": "Boys Jersey",
    "icon": "shirt",
-   "colour": "sand",
+   "colour": "blue",
    "total": 4,
    "online": 0,
    "months": null,
@@ -17154,7 +17169,7 @@
    "category": "GLOVES",
    "name": "GLOVES",
    "icon": "shirt",
-   "colour": "blue",
+   "colour": "mint",
    "total": 4,
    "online": 0,
    "months": null,
@@ -17166,7 +17181,7 @@
    "category": "High Neck",
    "name": "High Neck",
    "icon": "shirt",
-   "colour": "mint",
+   "colour": "peach",
    "total": 4,
    "online": 0,
    "months": [
@@ -17181,7 +17196,7 @@
    "category": "UPPER",
    "name": "UPPER",
    "icon": "shirt",
-   "colour": "peach",
+   "colour": "lilac",
    "total": 4,
    "online": 0,
    "months": null,
@@ -17193,7 +17208,7 @@
    "category": "Blanket",
    "name": "Blanket",
    "icon": "shawl",
-   "colour": "lemon",
+   "colour": "rose",
    "total": 3,
    "online": 0,
    "months": [
@@ -17208,27 +17223,12 @@
    "category": "Baby Kit",
    "name": "Baby Kit",
    "icon": "babykit",
-   "colour": "lemon",
+   "colour": "rose",
    "total": 2,
    "online": 0,
    "months": [
     0,
     12
-   ],
-   "sizes": []
-  },
-  {
-   "key": "boys|Baggy Pent",
-   "group": "boys",
-   "category": "Baggy Pent",
-   "name": "Baggy Pent",
-   "icon": "shirt",
-   "colour": "rose",
-   "total": 2,
-   "online": 0,
-   "months": [
-    48,
-    144
    ],
    "sizes": []
   },
@@ -17455,12 +17455,27 @@
    "sizes": []
   },
   {
+   "key": "girls|Girls Jersey",
+   "group": "girls",
+   "category": "Girls Jersey",
+   "name": "Girls Jersey",
+   "icon": "shirt",
+   "colour": "rose",
+   "total": 5,
+   "online": 0,
+   "months": [
+    96,
+    144
+   ],
+   "sizes": []
+  },
+  {
    "key": "girls|GLOVES",
    "group": "girls",
    "category": "GLOVES",
    "name": "GLOVES",
    "icon": "shirt",
-   "colour": "rose",
+   "colour": "sky",
    "total": 4,
    "online": 0,
    "months": null,
@@ -17472,7 +17487,7 @@
    "category": "High Neck",
    "name": "High Neck",
    "icon": "shirt",
-   "colour": "sky",
+   "colour": "sand",
    "total": 4,
    "online": 0,
    "months": [
@@ -17487,7 +17502,7 @@
    "category": "Round Neck",
    "name": "Round Neck",
    "icon": "shirt",
-   "colour": "sand",
+   "colour": "blue",
    "total": 4,
    "online": 4,
    "months": [
@@ -17502,7 +17517,7 @@
    "category": "Blanket",
    "name": "Blanket",
    "icon": "shawl",
-   "colour": "mint",
+   "colour": "peach",
    "total": 3,
    "online": 0,
    "months": [
@@ -17517,7 +17532,7 @@
    "category": "Baby Kit",
    "name": "Baby Kit",
    "icon": "babykit",
-   "colour": "mint",
+   "colour": "peach",
    "total": 2,
    "online": 0,
    "months": [
@@ -17527,39 +17542,12 @@
    "sizes": []
   },
   {
-   "key": "girls|Girls Jersey",
-   "group": "girls",
-   "category": "Girls Jersey",
-   "name": "Girls Jersey",
-   "icon": "shirt",
-   "colour": "peach",
-   "total": 2,
-   "online": 0,
-   "months": null,
-   "sizes": []
-  },
-  {
-   "key": "girls|Jersey",
-   "group": "girls",
-   "category": "Jersey",
-   "name": "Jersey",
-   "icon": "shirt",
-   "colour": "lilac",
-   "total": 2,
-   "online": 0,
-   "months": [
-    96,
-    144
-   ],
-   "sizes": []
-  },
-  {
    "key": "girls|KNIT WEAR",
    "group": "girls",
    "category": "KNIT WEAR",
    "name": "KNIT WEAR",
    "icon": "shirt",
-   "colour": "lemon",
+   "colour": "lilac",
    "total": 2,
    "online": 0,
    "months": [
@@ -17574,7 +17562,7 @@
    "category": "Koti",
    "name": "Koti",
    "icon": "shirt",
-   "colour": "rose",
+   "colour": "lemon",
    "total": 2,
    "online": 0,
    "months": null,
@@ -17586,7 +17574,7 @@
    "category": "Stoller",
    "name": "Stoller",
    "icon": "stole",
-   "colour": "blue",
+   "colour": "sand",
    "total": 2,
    "online": 0,
    "months": null,
@@ -17598,7 +17586,7 @@
    "category": "Tights",
    "name": "Tights",
    "icon": "shirt",
-   "colour": "sand",
+   "colour": "sky",
    "total": 2,
    "online": 0,
    "months": [
@@ -17613,7 +17601,7 @@
    "category": "Towels",
    "name": "Towels",
    "icon": "towel",
-   "colour": "lilac",
+   "colour": "peach",
    "total": 2,
    "online": 0,
    "months": null,
@@ -17625,7 +17613,7 @@
    "category": "Baby Bibs",
    "name": "Baby Bibs",
    "icon": "shirt",
-   "colour": "mint",
+   "colour": "blue",
    "total": 1,
    "online": 0,
    "months": [
@@ -17640,7 +17628,7 @@
    "category": "Baby Shawls",
    "name": "Baby shawls",
    "icon": "shawl",
-   "colour": "lilac",
+   "colour": "peach",
    "total": 1,
    "online": 0,
    "months": [
@@ -17655,7 +17643,7 @@
    "category": "BABY SHOES",
    "name": "BABY SHOES",
    "icon": "shirt",
-   "colour": "lilac",
+   "colour": "peach",
    "total": 1,
    "online": 0,
    "months": null,
@@ -17667,13 +17655,25 @@
    "category": "Girls Pant",
    "name": "Girls Pant",
    "icon": "pants",
-   "colour": "rose",
+   "colour": "lemon",
    "total": 1,
    "online": 0,
    "months": [
     60,
     168
    ],
+   "sizes": []
+  },
+  {
+   "key": "girls|Jersey",
+   "group": "girls",
+   "category": "Jersey",
+   "name": "Jersey",
+   "icon": "shirt",
+   "colour": "lemon",
+   "total": 1,
+   "online": 0,
+   "months": null,
    "sizes": []
   },
   {
