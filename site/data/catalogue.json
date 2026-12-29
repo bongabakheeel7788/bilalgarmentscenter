@@ -17050,32 +17050,32 @@
    "sizes": []
   },
   {
-   "key": "boys|Socks",
-   "group": "boys",
-   "category": "Socks",
-   "name": "Socks",
-   "icon": "cap",
-   "colour": "sky",
-   "total": 9,
-   "online": 0,
-   "months": [
-    0,
-    120
-   ],
-   "sizes": []
-  },
-  {
    "key": "boys|Baggy Pent",
    "group": "boys",
    "category": "Baggy Pent",
    "name": "Baggy Pent",
    "icon": "shirt",
-   "colour": "peach",
-   "total": 8,
+   "colour": "mint",
+   "total": 9,
    "online": 0,
    "months": [
     48,
     144
+   ],
+   "sizes": []
+  },
+  {
+   "key": "boys|Socks",
+   "group": "boys",
+   "category": "Socks",
+   "name": "Socks",
+   "icon": "cap",
+   "colour": "sand",
+   "total": 9,
+   "online": 0,
+   "months": [
+    0,
+    120
    ],
    "sizes": []
   },
