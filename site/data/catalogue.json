@@ -1079,7 +1079,7 @@
      "size": "26",
      "colour": "skin",
      "price": 2450,
-     "availability": "few"
+     "availability": "out"
     },
     {
      "id": 5685,
@@ -1882,14 +1882,14 @@
      "size": "24",
      "colour": "Standard",
      "price": 450,
-     "availability": "out"
+     "availability": "in"
     },
     {
      "id": 5313,
      "size": "24",
      "colour": "White",
      "price": 450,
-     "availability": "out"
+     "availability": "in"
     },
     {
      "id": 5305,
@@ -1959,14 +1959,14 @@
      "size": "26",
      "colour": "Standard",
      "price": 450,
-     "availability": "out"
+     "availability": "in"
     },
     {
      "id": 5314,
      "size": "26",
      "colour": "White",
      "price": 450,
-     "availability": "out"
+     "availability": "in"
     },
     {
      "id": 5306,
@@ -2036,14 +2036,14 @@
      "size": "28",
      "colour": "Standard",
      "price": 450,
-     "availability": "out"
+     "availability": "in"
     },
     {
      "id": 5315,
      "size": "28",
      "colour": "White",
      "price": 450,
-     "availability": "out"
+     "availability": "in"
     }
    ],
    "first_published": "2026-10-23",
@@ -9864,7 +9864,7 @@
      "size": "20",
      "colour": "Washable",
      "price": 850,
-     "availability": "few"
+     "availability": "out"
     },
     {
      "id": 1176,
