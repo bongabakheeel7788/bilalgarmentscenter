@@ -1093,7 +1093,7 @@
      "size": "28",
      "colour": "Purple",
      "price": 2450,
-     "availability": "few"
+     "availability": "out"
     },
     {
      "id": 5679,
@@ -1107,7 +1107,7 @@
      "size": "28",
      "colour": "skin",
      "price": 2450,
-     "availability": "few"
+     "availability": "out"
     },
     {
      "id": 5686,
@@ -1184,7 +1184,7 @@
      "size": "34",
      "colour": "Red",
      "price": 2550,
-     "availability": "few"
+     "availability": "out"
     },
     {
      "id": 5700,
